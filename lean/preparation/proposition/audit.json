@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "clause": "positive",
+      "conclusion": "The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "clause": "list",
+      "conclusion": "The list is finite and may contain any full-dimensional realized representative of the requested face dimension. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The list is finite and may contain any full-dimensional realized representative of the requested face dimension.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The list is finite and may contain any full-dimensional realized representative of the requested face dimension.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The list is finite and may contain any full-dimensional realized representative of the requested face dimension.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "clause": "dimension",
+      "conclusion": "Each finite hull in the list must have the full specified dimension, matching the original face dimension. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. Each finite hull in the list must have the full specified dimension, matching the original face dimension.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. Each finite hull in the list must have the full specified dimension, matching the original face dimension.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. Each finite hull in the list must have the full specified dimension, matching the original face dimension.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "clause": "appearance",
+      "conclusion": "Appearance means an isomorphic face lattice, so the model works across embedded coordinate dimensions. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. Appearance means an isomorphic face lattice, so the model works across embedded coordinate dimensions.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. Appearance means an isomorphic face lattice, so the model works across embedded coordinate dimensions.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. In face dimension one the segment suffices as the only type. The unrestricted assertion requires a new list and threshold for each requested dimension.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. Appearance means an isomorphic face lattice, so the model works across embedded coordinate dimensions.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "831a22b00944ee73768a647ebbf5d804a9bf4539399bd9a59b03cbac177176fc",
+  "repository": "lean4human/L4H-20261216-065606-6C26-FiniteUnavoidableListOfPolytopeFaces",
+  "reviewer_operation": "site-review-O4qZbaThHwtZqYYShR_d9PIgQ8wKSVQFUt0ezpmJe14",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Garden allows any finite list of combinatorial types at each positive face dimension. Realized full-dimensional representatives encode the list and a face-lattice isomorphism determines appearance. The Lean target covers the assigned passage with its dimensional and combinatorial scope accounted for.",
+  "source_digest": "d1bd32efc2d97798d5fffff3483af0cb987b46a6ed4717403406be2028d35735",
+  "target_id": "proposition"
+}
