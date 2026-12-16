@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f08abfb8a133ff86ba20c38e99c79b87728d38f8b6ee2637bd2b0b302a6218d4",
-      "source": {
-        "revision": "4716b45bacc3340db5899c1f6d5a292a0585945a",
-        "path": "README.md",
-        "sha256": "d1bd32efc2d97798d5fffff3483af0cb987b46a6ed4717403406be2028d35735",
-        "authors": [
-          "Gil Kalai"
-        ],
-        "locator": "Open Problem Garden, node 778, second conjecture, finite list",
-        "prior_credit": "The Garden gives this weakening on Gil Kalai’s problem page. Meisinger, Kleinschmidt and Kalai treated three-dimensional faces of rational polytopes."
-      },
       "reading": {
         "en": {
           "statement": "For each positive integer $k$, is there a finite list of convex $k$-polytopes and an integer $D$ such that every convex polytope of dimension at least $D$ has a $k$-face combinatorially equivalent to some entry?",
@@ -35,7 +23,43 @@
           "title": "不可避免的面能否用有限列表刻画？",
           "value": "只要能在每个固定维数找到一个顶点数有统一上界的面，就能得到所需列表。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "An empty list fails on a large simplex.",
+        "correspondence": {
+          "conclusion": "One of the listed types occurs.",
+          "correspondence": "Discarding duplicate representatives does not change existence. Order isomorphism includes both extreme elements.",
+          "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. Every k-dimensional face has a representative in its own affine coordinates.",
+          "hypotheses": "The list is chosen before the ambient dimension.",
+          "reviewer": "site-review-O4qZbaThHwtZqYYShR_d9PIgQ8wKSVQFUt0ezpmJe14",
+          "scope": "No restriction to simple polytopes.",
+          "source_statement": "For each positive integer $k$, is there a finite list of convex $k$-polytopes and an integer $D$ such that every convex polytope of dimension at least $D$ has a $k$-face combinatorially equivalent to some entry?"
+        },
+        "dependencies": "Finite families of generating sets.",
+        "domains": "Each representative lives in real k-space.",
+        "evidence": {
+          "audit_sha256": "69e84a80e90ce5a76cb30eab6b825b7d444c6f4474d9e2a63bf70b7b6d06c559",
+          "owner_pull_request": 1,
+          "proposal_sha256": "831a22b00944ee73768a647ebbf5d804a9bf4539399bd9a59b03cbac177176fc"
+        },
+        "nonvacuity": "There are polytopes of arbitrarily high dimension.",
+        "preparer": "site-publication-4716b45bacc3340db5899c1f6d5a292a0585945a",
+        "reviewer": "site-review-O4qZbaThHwtZqYYShR_d9PIgQ8wKSVQFUt0ezpmJe14",
+        "source_sha256": "d1bd32efc2d97798d5fffff3483af0cb987b46a6ed4717403406be2028d35735",
+        "target_digest": "f08abfb8a133ff86ba20c38e99c79b87728d38f8b6ee2637bd2b0b302a6218d4"
+      },
+      "source": {
+        "authors": [
+          "Gil Kalai"
+        ],
+        "locator": "Open Problem Garden, node 778, second conjecture, finite list",
+        "path": "README.md",
+        "prior_credit": "The Garden gives this weakening on Gil Kalai’s problem page. Meisinger, Kleinschmidt and Kalai treated three-dimensional faces of rational polytopes.",
+        "revision": "4716b45bacc3340db5899c1f6d5a292a0585945a",
+        "sha256": "d1bd32efc2d97798d5fffff3483af0cb987b46a6ed4717403406be2028d35735"
+      },
+      "state": "ready",
+      "target_digest": "f08abfb8a133ff86ba20c38e99c79b87728d38f8b6ee2637bd2b0b302a6218d4"
     }
   }
 }
