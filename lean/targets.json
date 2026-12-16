@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065606-6C26-FiniteUnavoidableListOfPolytopeFaces",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f08abfb8a133ff86ba20c38e99c79b87728d38f8b6ee2637bd2b0b302a6218d4",
+      "source": {
+        "revision": "4716b45bacc3340db5899c1f6d5a292a0585945a",
+        "path": "README.md",
+        "sha256": "d1bd32efc2d97798d5fffff3483af0cb987b46a6ed4717403406be2028d35735",
+        "authors": [
+          "Gil Kalai"
+        ],
+        "locator": "Open Problem Garden, node 778, second conjecture, finite list",
+        "prior_credit": "The Garden gives this weakening on Gil Kalai’s problem page. Meisinger, Kleinschmidt and Kalai treated three-dimensional faces of rational polytopes."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, is there a finite list of convex $k$-polytopes and an integer $D$ such that every convex polytope of dimension at least $D$ has a $k$-face combinatorially equivalent to some entry?",
+          "title": "A finite list of unavoidable face types",
+          "value": "It would suffice to force some bounded vertex count in each fixed face dimension."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，能否给出有限个凸 $k$ 维多胞体和整数 $D$，使每个维数至少为 $D$ 的凸多胞体都有一个 $k$ 维面组合等价于其中之一？",
+          "title": "不可避免的面能否用有限列表刻画？",
+          "value": "只要能在每个固定维数找到一个顶点数有统一上界的面，就能得到所需列表。"
+        }
+      }
+    }
+  }
 }
